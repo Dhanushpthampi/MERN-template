@@ -1,0 +1,42 @@
+# ------------------------------
+# Node.js / Backend
+# ------------------------------
+server/node_modules/
+server/.env
+server/dist/
+server/build/
+server/npm-debug.log*
+server/yarn-debug.log*
+server/yarn-error.log*
+
+# ------------------------------
+# React / Frontend
+# ------------------------------
+client/node_modules/
+client/.env
+client/dist/
+client/build/
+client/npm-debug.log*
+client/yarn-debug.log*
+client/yarn-error.log*
+
+# ------------------------------
+# Logs
+# ------------------------------
+*.log
+
+# ------------------------------
+# OS Files
+# ------------------------------
+.DS_Store
+Thumbs.db
+
+# ------------------------------
+# IDE / Editor
+# ------------------------------
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
